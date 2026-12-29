@@ -1,0 +1,6 @@
+{
+  "name": "Solar Drift",
+  "description": "High-speed 3D desert canyon bike racing game with rally motorcycles, rival AI, nitro boosts, jump ramps, and golden-hour sandstone landscapes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
